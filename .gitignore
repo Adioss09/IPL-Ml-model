@@ -1,0 +1,42 @@
+# Ignore Python bytecode files
+*.pyc
+*.pyo
+__pycache__/
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore virtual environment directories
+venv/
+env/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore logs and temporary files
+*.log
+*.tmp
+
+# Ignore machine learning model files
+*.h5
+*.ckpt
+*.pth
+*.pt
+
+# Ignore data files
+*.csv
+*.tsv
+*.json
+*.xlsx
+
+# Ignore cache files
+.cache/
+*.cache
+
+# Ignore IDE specific files
+.vscode/
+.idea/
+
+# Ignore Git specific files
+*.orig
